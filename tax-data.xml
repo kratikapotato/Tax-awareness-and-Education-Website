@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<taxEducation>
+  <website>
+    <name>TAXWISE</name>
+    <title>Tax Awareness and Education Website</title>
+    <purpose>To explain basic tax concepts, categories and examples for educational purposes.</purpose>
+  </website>
+  <taxCategories>
+    <category type="direct">
+      <name>Direct Tax</name>
+      <description>A tax paid directly by a person or organisation to the government.</description>
+      <example>Income tax</example>
+    </category>
+    <category type="indirect">
+      <name>Indirect Tax</name>
+      <description>A tax charged on goods or services and generally collected through a seller or service provider.</description>
+      <example>Goods and Services Tax (GST)</example>
+    </category>
+  </taxCategories>
+  <calculator>
+    <name>GST Price Calculator</name>
+    <formula>Tax amount = Amount before tax * Tax rate / 100</formula>
+    <sampleRates>
+      <rate>5</rate>
+      <rate>12</rate>
+      <rate>18</rate>
+      <rate>28</rate>
+    </sampleRates>
+    <note>Sample rates are for demonstrating the calculator only and do not establish the applicable rate for a product or service.</note>
+  </calculator>
+</taxEducation>
